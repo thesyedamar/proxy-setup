@@ -2,7 +2,7 @@
 
 # ============================================
 #   Claude Code Router - Team Setup Script
-#   By: SNK Software House
+#   
 #   Run: bash setup.sh
 # ============================================
 
