@@ -1,7 +1,7 @@
 # ============================================
 #   Claude Code Router - Team Setup Script
 #   Windows PowerShell Version
-#   By: SNK Software House
+
 # ============================================
 
 Write-Host ""
